@@ -280,7 +280,7 @@ export default function ReplayPage() {
     return () => {
       safeDestroy();
     };
-  }, [events, speed, skipInactive, showDebug, isPlaying, initReplayer]);
+  }, [events, speed, skipInactive, showDebug]);
 
   // Load events from localStorage
   const loadEventsFromStorage = (): boolean => {
